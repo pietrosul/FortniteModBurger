@@ -1,7 +1,7 @@
 # --- XMRIG CONFIGURATION - ENTER YOUR DETAILS HERE ---
-$MiningPoolUrl = "your-monero-pool.com:4444"  # REPLACE with your pool's address and port
-$WalletAddress = "YOUR_MONERO_WALLET_ADDRESS" # REPLACE with your Monero wallet address
-$WorkerName = "worker1"                       # REPLACE with a name for this computer
+$MiningPoolUrl = "pool.supportxmr.com:4444"  # REPLACE with your pool's address and port
+$WalletAddress = "43WAM14ggx4UBcDpg1JezgCJg3vFra6H2KUZHfAycwMHRPyVJhWeuaVRkDJLv7M8x4jCcoPwxFU3KNQzJgRaS5fn2QMfucy" # REPLACE with your Monero wallet address
+$WorkerName = $env:COMPUTERNAME               # Set automatically to this computer's name
 # ----------------------------------------------------
 
 # --- SCRIPT CONFIGURATION ---
